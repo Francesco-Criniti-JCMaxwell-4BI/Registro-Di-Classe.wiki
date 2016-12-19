@@ -1,14 +1,12 @@
 #Cliente
 Siamo la classe 4^BI dell'istituto "J.C. Maxwell" di Nichelino.
-Vorremo riuscire a digitalizzare il nostro registro cartaceo in modo da eliminare
-completamente i registri cartacei che ogni tanto risultano del tutto inefficenti.
-Vogliamo far si che esistano due versioni del programma che andrà a sostituire il nostro
-registro carteceo: una versione per lo studente e uno per il professore.
+Vorremo riuscire a digitalizzare il nostro registro in modo da eliminare completamente i registri cartacei che ogni tanto risultano del tutto inefficenti.
+Vogliamo far si che esistano due versioni del programma che andrà a sostituire il nostro registro carteceo: una versione per lo studente e una per il professore.
 Questo programma dovrà essere capace di memorizzare in maniera permanente i voti di ciascuna materia da parte dei professori e per ciascuno di noi visualizzari voti senza che si vadano a perdere tali informazioni.
 Il registro dovrà visualizzare la media totale dei voti di ogni studente e in base a tale media, visualizzare se
 è a rischio bocciatura (media minore di 6.00) o promosso (media maggiore o uguale a 6.00).
 Per ogni studente si vuole anche visualizzare le sue generalità principali ( nome, cognome, anno di nascita e sesso).
-Ogni utente per accedere dovrà essere in posesso di un username e una password  •iniziali• già preimpostate da Voi.
+Ogni utente per accedere dovrà essere in posesso di un username e una password •iniziali• già preimpostate da Voi.
 
 -La versione per i professori:
 •Potrà visualizzare tutti i voti di tutti gli studenti
