@@ -23,3 +23,8 @@ Ogni utente per accedere dovrà essere in possesso di un username e una password
 •Potrà visualizzare le proprie informazioni riservate ( nome, cognome, anno di nascita e sesso)
 •Potrà avere la possibilità di cambiare la password del proprio account
 
+Se i costi non sono elevati, vorremmo anche avere un interfaccia grafica per semplificare le cose a chi di computer non
+se ne intende più di tanto.
+Ma ovviamente se questo non fosse possibile la versione console va più che bene!
+
+
