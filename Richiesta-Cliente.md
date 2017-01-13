@@ -9,19 +9,19 @@ Per ogni studente si vuole anche visualizzare le sue generalità principali ( no
 Ogni utente per accedere dovrà essere in possesso di un username e una password •iniziali• già preimpostate da Voi.
 
 -La versione per i professori:
-•Potrà visualizzare tutti i voti di tutti gli studenti
-•Media totale voti
-•Potrà visualizzare se lo studente è a rischio sospensione giudizio/rischio Bocciatura
-•Generalità personali di ogni studente
-•La possibilità di aggiungere voti per singola materia
-•Potrà avere la possibilità di modificare la password del proprio account
+1. Potrà visualizzare tutti i voti di tutti gli studenti
+2. Media totale voti
+3. Potrà visualizzare se lo studente è a rischio sospensione giudizio/rischio Bocciatura
+4. Generalità personali di ogni studente
+5. La possibilità di aggiungere voti per singola materia
+6. Potrà avere la possibilità di modificare la password del proprio account
 
 -La versione per lo studente:
-•Potrà visualizzare i voti propri di ciascuna materia
-•Potrà visualizzare la media totale propria
-•Potrà visualizzare se è a rischio sospensione giudizio/rischio Bocciatura
-•Potrà visualizzare le proprie informazioni riservate ( nome, cognome, anno di nascita e sesso)
-•Potrà avere la possibilità di cambiare la password del proprio account
+1. Potrà visualizzare i voti propri di ciascuna materia
+2. Potrà visualizzare la media totale propria
+3. Potrà visualizzare se è a rischio sospensione giudizio/rischio Bocciatura
+4. Potrà visualizzare le proprie informazioni riservate ( nome, cognome, anno di nascita e sesso)
+5. Potrà avere la possibilità di cambiare la password del proprio account
 
 Se i costi non sono elevati, vorremmo anche avere un interfaccia grafica per semplificare le cose a chi di computer non
 se ne intende più di tanto.
