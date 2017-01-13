@@ -1,13 +1,14 @@
 Salve, 
 da quanto letto abbiamo capito che la vostra richiesta consiste nella creazione di un progetto dati riferito alla sostituzione del vostro registro elettronico cartaceo. Ottima idea. Per fare un breve riassunto con le modifiche che noi pensiamo siano abbastanza importanti possiamo dire che: Il **SW*** ( Software = Programma) del registro dovrà avere un interfaccia unica ( Console o Grafica, ma noi pensiamo di optare per quella grafica) , ma con l'unica differenza che in base ai dati con cui si accede ( professore o studente) le informazioni visualizzate cambiano.
 
-### Il professore infatti potrà visualizzare tutti i voti degli studenti della Vostra classe con relativa media totale ( A proposito di questo pensiamo che visualizzare anche la media unica della materia si un dato importante), visualizzare in base a tale media se è a rischio bocciatura o no tenendo conto di una soglia di 6.00; potrà visualizzare tramite apposita sezione tutte le informazioni private dello studente come: nome, cognome, data di nascita e sesso. E cosa più importante potrà aggiungere in ogni materia i voti ottenuti. E oltre a questo avrà anche la possibilità in caso di necessità di poter cambiare la password.
+ Il professore infatti potrà visualizzare tutti i voti degli studenti della Vostra classe con relativa media totale ( A proposito di questo pensiamo che visualizzare anche la media unica della materia si un dato importante), visualizzare in base a tale media se è a rischio bocciatura o no tenendo conto di una soglia di 6.00; potrà visualizzare tramite apposita sezione tutte le informazioni private dello studente come: nome, cognome, data di nascita e sesso. E cosa più importante potrà aggiungere in ogni materia i voti ottenuti. E oltre a questo avrà anche la possibilità in caso di necessità di poter cambiare la password.
 
-### Lo studente invece a differenza del professore potrà visualizzare solamente i suoi voti e le sue generalità personali, insieme alle medie totali delle singole materie per poi visualizzare anche quella totale. E oltre a questo avrà anche la possibilità in caso di necessità di poter cambiare la password.
-### Possiamo aggiungere il fatto che da come detto, al registro potrà accedere una persona alla volta; a proposito di questo abbiamo pensato a una soluzione migliore: le carratteristiche non cambieranno, solamente che saranno distinti i professori dagli studenti, in modo da poter far accedere contemporaneamente uno studente e un professore. Secondo Noi è molto più utile così. In caso sia loggato già qualcuno in quella categoria ( professore o studente), e qualcuno cercasse di effettura il log-in, gli verrà visualizzato un messaggio di errore ("Qualcuno è già loggato nel SW"); e come richiesto ogni 10 minuti di inattività colui che ha effettuato il log-in verrà disconesso dal SW.
+Lo studente invece a differenza del professore potrà visualizzare solamente i suoi voti e le sue generalità personali, insieme alle medie totali delle singole materie per poi visualizzare anche quella totale. E oltre a questo avrà anche la possibilità in caso di necessità di poter cambiare la password.
+Possiamo aggiungere il fatto che da come detto, al registro potrà accedere una persona alla volta; a proposito di questo abbiamo pensato a una soluzione migliore: le carratteristiche non cambieranno, solamente che saranno distinti i professori dagli studenti, in modo da poter far accedere contemporaneamente uno studente e un professore. Secondo Noi è molto più utile così. In caso sia loggato già qualcuno in quella categoria ( professore o studente), e qualcuno cercasse di effettura il log-in, gli verrà visualizzato un messaggio di errore ("Qualcuno è già loggato nel SW"); e come richiesto ogni 10 minuti di inattività colui che ha effettuato il log-in verrà disconesso dal SW.
 
 Specifiche Esterne:
-Il registro di classe disporrà di 2 versioni in base all'utente che effettuerà l'accesso
+
+**Il registro di classe disporrà di 2 versioni in base all'utente che effettuerà l'accesso**
 
 Specifiche ESTERNE per Versione Studente.
 
@@ -36,16 +37,7 @@ Materie insufficienti >3 ------> Rischio Bocciatura
 I.5 Vogliamo far si che si possa connettere un utente alla volta al registro. In caso fosse connesso già qualcuno e un altra persona cerchi di accedere, dovrà visualizzare un messaggio di errore.
 I.6 In caso una persona resti inattiva per più di 10 minuti venga fatto il log-out dal suo account.
 
-
-
-Architettura
-
-Macro Blocchi
-
 interfaccia utente
 struttura dati
 
-Scomposizione in componenti piu' semplici
-
-Data la semplicita' del progetto i Macro Blocchi corrispondono ai componenti piu' semplici
 
