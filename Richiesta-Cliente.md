@@ -23,16 +23,11 @@ Ogni utente per accedere dovrà essere in possesso di un username e una password
 6. Potrà avere la possibilità di modificare la password del proprio account
 
 
--La versione per lo studente:
-
+La versione per lo studente:
 1. Potrà visualizzare i voti propri di ciascuna materia
-
 2. Potrà visualizzare la media totale propria
-
 3. Potrà visualizzare se è a rischio sospensione giudizio/rischio Bocciatura
-
 4. Potrà visualizzare le proprie informazioni riservate ( nome, cognome, anno di nascita e sesso)
-
 5. Potrà avere la possibilità di cambiare la password del proprio account
 
 
