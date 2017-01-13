@@ -6,9 +6,9 @@ Questo programma dovrà essere capace di memorizzare in maniera permanente i vot
 Il registro dovrà visualizzare la media totale dei voti di ogni studente e in base a tale media, visualizzare se
 media insufficiente (media minore di 6.00) o media sufficiente (media maggiore o uguale a 6.00). Se c'è almeno una materia insufficiente visualizzare a rischio sospensione giudizio, se più di 3 materie visualizzare rischio bocciatura.
 Per ogni studente si vuole anche visualizzare le sue generalità principali ( nome, cognome, anno di nascita e sesso).
-Ogni utente per accedere dovrà essere in possesso di un username e una password •iniziali• già preimpostate da Voi.
+Ogni utente per accedere dovrà essere in possesso di un **username** e una **password** iniziale già preimpostate da Voi.
 
--La versione per i professori:
+**La versione per i professori:**
 
 1. Potrà visualizzare tutti i voti di tutti gli studenti
 
@@ -23,16 +23,21 @@ Ogni utente per accedere dovrà essere in possesso di un username e una password
 6. Potrà avere la possibilità di modificare la password del proprio account
 
 
-La versione per lo studente:
+**La versione per lo studente:**
+
 1. Potrà visualizzare i voti propri di ciascuna materia
+
 2. Potrà visualizzare la media totale propria
+
 3. Potrà visualizzare se è a rischio sospensione giudizio/rischio Bocciatura
+
 4. Potrà visualizzare le proprie informazioni riservate ( nome, cognome, anno di nascita e sesso)
+
 5. Potrà avere la possibilità di cambiare la password del proprio account
 
 
-Se i costi non sono elevati, vorremmo anche avere un interfaccia grafica per semplificare le cose a chi di computer non
-se ne intende più di tanto.
-Ma ovviamente se questo non fosse possibile la versione console va più che bene!
+_Se i costi non sono elevati, vorremmo anche avere un interfaccia grafica per semplificare le cose a chi di computer non_
+_se ne intende più di tanto._
+_Ma ovviamente se questo non fosse possibile la versione console va più che bene!_
 
 
