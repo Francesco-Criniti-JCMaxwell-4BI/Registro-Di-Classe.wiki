@@ -10,7 +10,7 @@ Specifiche Esterne:
 
 **Il registro di classe disporrà di 2 versioni in base all'utente che effettuerà l'accesso**
 
-Specifiche ESTERNE per Versione Studente.
+**Specifiche ESTERNE per Versione Studente.**
 
 E.1 Registro Elettronico deve visualizzare in maniera permanente le votazioni di ogni studente per ogni materia.
 E.2 Registro elettronico deve visualizzare la media per ogni materia e visualizzare se la materia è sufficiente oppure insufficiente.
@@ -19,14 +19,15 @@ E.4 In base al numero di materie insufficienti l'utente potrà visualizzare se i
 E.5 Potranno essere visualizzate e modificate le generalità dello studente (nome, cognome, anno di nascita e sesso).
 E.6 L'utente potrà apportare la modifica della propria password per accedere al servizio.
 
-Specifiche ESTERNE per Versione Professore.
+**Specifiche ESTERNE per Versione Professore.**
+
 E.1 Registro Elettronico deve visualizzare e dare la possibilità di aggiungere e modificare in maniera permanente le votazioni di ogni studente per la propria materia.
 E.2 Registro elettronico deve visualizzare la media per la propria materia e visualizzare se la materia è sufficiente oppure insufficiente.
 E.3 Potranno essere visualizzate le generalità dello studente (nome, cognome, anno di nascita e sesso).
 E.4 L'utente potrà apportare la modifica della propria password per accedere al servizio.
 
 
-Specifiche INTERNE
+**Specifiche INTERNE**
 
 I.1 Il Registro Elettronico verrà realizzato usando JAVA come linguaggio di programmazione.
 I.2 Il registro dovrà contenere un database per quanto riguarda sia le credenziali del log-in sia per i voti che per le generalità.
@@ -37,7 +38,7 @@ Materie insufficienti >3 ------> Rischio Bocciatura
 I.5 Vogliamo far si che si possa connettere un utente alla volta al registro. In caso fosse connesso già qualcuno e un altra persona cerchi di accedere, dovrà visualizzare un messaggio di errore.
 I.6 In caso una persona resti inattiva per più di 10 minuti venga fatto il log-out dal suo account.
 
-interfaccia utente
-struttura dati
+_**interfaccia utente**_
+_**struttura dati**_
 
 
