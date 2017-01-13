@@ -1,11 +1,13 @@
 #Cliente
 Siamo la classe 4^BI dell'istituto "J.C. Maxwell" di Nichelino.
 Vorremo riuscire a digitalizzare il nostro registro in modo da eliminare completamente i registri cartacei che ogni tanto risultano del tutto inefficenti.
+
 Vogliamo far si che esistano due versioni del programma che andrà a sostituire il nostro registro carteceo: una versione per lo studente e una per il professore.
 Questo programma dovrà essere capace di memorizzare in maniera permanente i voti di ciascuna materia da parte dei professori e per ciascuno di noi visualizzare i voti in modo permanente.
+
 Il registro dovrà visualizzare la media totale dei voti di ogni studente e in base a tale media, visualizzare se
-media insufficiente (media minore di 6.00) o media sufficiente (media maggiore o uguale a 6.00). Se c'è almeno una materia insufficiente visualizzare a rischio sospensione giudizio, se più di 3 materie visualizzare rischio bocciatura.
-Per ogni studente si vuole anche visualizzare le sue generalità principali ( nome, cognome, anno di nascita e sesso).
+media insufficiente (_media minore di 6.00_) o media sufficiente (_media maggiore o uguale a 6.00_). Se c'è almeno una materia insufficiente visualizzare a rischio sospensione giudizio, se più di 3 materie visualizzare rischio bocciatura.
+Per ogni studente si vuole anche visualizzare le sue generalità principali ( _nome, cognome, anno di nascita e sesso_).
 Ogni utente per accedere dovrà essere in possesso di un **username** e una **password** iniziale già preimpostate da Voi.
 
 **La versione per i professori:**
