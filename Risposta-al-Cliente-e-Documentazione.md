@@ -1,3 +1,4 @@
+# Risposta al Cliente
 Salve, 
 da quanto letto abbiamo capito che la vostra richiesta consiste nella creazione di un progetto dati riferito alla sostituzione del vostro registro elettronico cartaceo. Ottima idea. Per fare un breve riassunto con le modifiche che noi pensiamo siano abbastanza importanti possiamo dire che: Il **SW*** ( Software = Programma) del registro dovrà avere un interfaccia unica ( Console o Grafica, ma noi pensiamo di optare per quella grafica) , ma con l'unica differenza che in base ai dati con cui si accede ( professore o studente) le informazioni visualizzate cambiano.
 
@@ -52,7 +53,8 @@ Materie insufficienti >3 ------> Rischio Bocciatura
 • S.I.6 In caso una persona resti inattiva per più di 10 minuti venga fatto il log-out dal suo account.
 
 # Macro Blocchi
-_**interfaccia utente**_
-_**struttura dati**_
-_**Database in Locale**_
-
+• _**interfaccia utente**_
+• _**struttura dati**_
+• _**Database in Locale**_
+•_**gestione account**_
+•_**formule per la gestione dei voti**_
