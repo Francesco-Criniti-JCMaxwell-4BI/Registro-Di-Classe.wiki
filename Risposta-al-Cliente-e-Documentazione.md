@@ -54,7 +54,11 @@ Materie insufficienti >3 ------> Rischio Bocciatura
 
 # Macro Blocchi
 • _**interfaccia utente**_
+
 • _**struttura dati**_
+
 • _**Database in Locale**_
+
 •_**gestione account**_
+
 •_**formule per la gestione dei voti**_
