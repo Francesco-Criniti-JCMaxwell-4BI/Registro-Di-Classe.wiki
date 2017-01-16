@@ -59,6 +59,6 @@ Materie insufficienti >3 ------> Rischio Bocciatura
 
 • _**Database in Locale**_
 
-•_**gestione account**_
+• _**gestione account**_
 
-•_**formule per la gestione dei voti**_
+• _**formule per la gestione dei voti**_
