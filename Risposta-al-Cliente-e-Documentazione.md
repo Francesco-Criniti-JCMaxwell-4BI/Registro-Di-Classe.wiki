@@ -46,9 +46,9 @@ Possiamo aggiungere il fatto che da come detto, al registro potrà accedere una 
 
 • S.I.4 Il Registro Elettronico per quanto riguarda lo stato dello studente (Rischio Sospensione Giudizio, Rischio Bocciatura) dovrà fare questo ragionamento:
 
-Materie insufficienti >=1 & <4 ------> Rischio Sospensione Giudizio
+-Materie insufficienti >=1 & <4 ------> Rischio Sospensione Giudizio
 
-Materie insufficienti >3 ------> Rischio Bocciatura
+-Materie insufficienti >3 ------> Rischio Bocciatura
 
 • S.I.5 Vogliamo far si che si possa connettere un utente alla volta al registro. In caso fosse connesso già qualcuno e un altra persona cerchi di accedere, dovrà visualizzare un messaggio di errore.
 
