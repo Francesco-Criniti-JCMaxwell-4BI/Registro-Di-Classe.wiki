@@ -53,12 +53,12 @@ Materie insufficienti >3 ------> Rischio Bocciatura
 • S.I.6 In caso una persona resti inattiva per più di 10 minuti venga fatto il log-out dal suo account.
 
 # Macro Blocchi
-• _**interfaccia utente**_
+• _**Interfaccia utente**_
 
-• _**struttura dati**_
+• _**Struttura dati**_
 
 • _**Database in Locale**_
 
-• _**gestione account**_
+• _**Gestione account**_
 
-• _**formule per la gestione dei voti**_
+• _**Formule per la gestione dei voti**_
