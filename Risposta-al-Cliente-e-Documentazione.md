@@ -64,3 +64,7 @@ Possiamo aggiungere il fatto che da come detto, al registro potrà accedere una 
 • _**Gestione account**_
 
 • _**Formule per la gestione dei voti**_
+
+# Suddivisioni in Blocchi più semplici
+
+• Questo primo progetto prevede Macro Blocchi già di per se semplici quindi lavoreremo direttamente sui macro blocchi.
