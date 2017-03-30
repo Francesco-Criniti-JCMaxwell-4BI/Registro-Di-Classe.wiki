@@ -40,7 +40,7 @@ Possiamo aggiungere il fatto che da come detto, al registro potrà accedere una 
 
 • S.I.1 Il Registro Elettronico verrà realizzato usando JAVA come linguaggio di programmazione.
 
-• S.I.2 Il registro dovrà contenere un database per quanto riguarda sia le credenziali del log-in sia per i voti che per le generalità.
+• S.I.2 Il registro dovrà contenere semplici File di testo (.txt) usati come database per quanto riguarda sia le credenziali del log-in sia per i voti che per le generalità.
 
 • S.I.3 Il Registro Elettronico dovrà eseguire una procedura che calcoli la media e per i Professori dovrà visualizzare quella della propria materia per lo Studente visualizzare quella di ogni singola materia.
 
@@ -59,7 +59,7 @@ Possiamo aggiungere il fatto che da come detto, al registro potrà accedere una 
 
 • _**Struttura dati**_
 
-• _**Database in Locale**_
+• _**File usati come Database in Locale**_
 
 • _**Gestione account**_
 
