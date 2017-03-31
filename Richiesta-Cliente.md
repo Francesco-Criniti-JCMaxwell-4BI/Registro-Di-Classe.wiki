@@ -7,7 +7,7 @@ Vogliamo far si che esistano due versioni del programma che andrà a sostituire 
 Questo programma dovrà essere capace di memorizzare in maniera permanente i voti di ciascuna materia da parte dei professori e per ciascuno di noi visualizzare i voti in modo permanente.
 
 Per ogni studente si vuole anche visualizzare le sue generalità principali ( _nome, cognome, anno di nascita e sesso_).
-Ogni utente per accedere dovrà essere in possesso di un **username** e una **password** iniziale già preimpostate da Voi.
+Ogni utente per accedere dovrà essere in possesso di un **username** e una **password** fornite su richiesta dall'Amministratore.
 
 **La versione per i professori:**
 
